@@ -1,5 +1,36 @@
 ### **Create a .me Mod (For Developers Only)**
 
+### **What .ME Mods Support:**
+
+- Prefabs  
+- 3D Models  
+- Shaders  
+- Any built-in Unity components  
+- All existing **MateEngine SDK components** (e.g. `AvatarMenuController.cs`)
+
+---
+
+### **Limitations on C# Scripts**
+
+`.me` mods **do not support custom C# scripts attached to prefabs** that are compiled outside of MateEngine.  
+This is due to a Unity engine limitation: **AssetBundles cannot deserialize MonoBehaviours from external assemblies at runtime**.
+
+If you want to develop a mod with your own C# logic:
+
+- You must compile your code into a separate **.dll assembly**
+- And **dynamically inject logic** into the prefab after loading
+- The `.me` system **does not currently support automatic injection of external MonoBehaviours**
+
+---
+
+### If You Need Script Support
+
+If your mod depends on custom C# logic (e.g. new `MonoBehaviour` classes), you will need to:
+
+- **Develop your own mod loader**
+- Or use reflection-based systems to manually attach components after runtime `.dll` load
+
+
 Creating a `.me` mod is easy! Just follow these steps:
 
 1. **Clone the full MateEngine Git repository**.  
