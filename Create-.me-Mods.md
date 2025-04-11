@@ -25,7 +25,7 @@ Mate Engine InDev
 │   └── Content
 ├── WIPs
 │   └── Content
-├── DebuggingY
+├── Debugging
 │   └── Content
 ├── Steam Exclusives
 │   └── Content
