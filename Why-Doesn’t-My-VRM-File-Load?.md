@@ -38,28 +38,28 @@ MMD bone structures are **not** the same as Unity’s Humanoid system — and th
 
 Here’s what a correct Humanoid hierarchy looks like:
 
-```
 VRMModel (GameObject)
-├── Armature (Root bone, "Hips")
-│   ├── Spine
-│   │   ├── Chest
-│   │   │   ├── UpperChest (optional)
-│   │   │   │   ├── Neck
-│   │   │   │   │   └── Head
-│   │   │   │   │       ├── LeftEye
-│   │   │   │   │       ├── RightEye
-│   │   │   │   │       └── Jaw (optional)
-│   │   │   ├── LeftShoulder → LeftUpperArm → LeftLowerArm → LeftHand → Fingers
-│   │   │   ├── RightShoulder → RightUpperArm → RightLowerArm → RightHand → Fingers
-│   ├── LeftUpperLeg → LeftLowerLeg → LeftFoot → LeftToes (optional)
-│   └── RightUpperLeg → RightLowerLeg → RightFoot → RightToes (optional)
+├── Armature
+│   └── Hips (Root bone in Humanoid setup)
+│       ├── Spine
+│       │   ├── Chest
+│       │   │   ├── UpperChest (optional)
+│       │   │   │   ├── Neck
+│       │   │   │   │   └── Head
+│       │   │   │   │       ├── LeftEye
+│       │   │   │   │       ├── RightEye
+│       │   │   │   │       └── Jaw (optional)
+│       │   │   ├── LeftShoulder → LeftUpperArm → LeftLowerArm → LeftHand → Fingers
+│       │   │   └── RightShoulder → RightUpperArm → RightLowerArm → RightHand → Fingers
+│       ├── LeftUpperLeg → LeftLowerLeg → LeftFoot → LeftToes (optional)
+│       └── RightUpperLeg → RightLowerLeg → RightFoot → RightToes (optional)
 ├── Meshes (SkinnedMeshRenderer)
 ├── Animator (on root or child GameObject)
 ├── VRMMeta (for VRM0.x)
 ├── Vrm10Instance (for VRM1.0)
 ├── VRMBlendShapeProxy (for blendshape control)
 ├── Other components...
-```
+
 
 **Use this structure as a reference to debug your own model!**  
 Even one missing or misnamed bone can break the import.
