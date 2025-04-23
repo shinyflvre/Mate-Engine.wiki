@@ -37,7 +37,7 @@ If you converted an MMD file (common mistake!) without properly adjusting the bo
 MMD bone structures are **not** the same as Unity’s Humanoid system — and that’s a problem.
 
 Here’s what a correct Humanoid hierarchy looks like:
-
+```
 VRMModel (GameObject)
 ├── Armature
 │   └── Hips (Root bone in Humanoid setup)
@@ -59,6 +59,7 @@ VRMModel (GameObject)
 ├── Vrm10Instance (for VRM1.0)
 ├── VRMBlendShapeProxy (for blendshape control)
 ├── Other components...
+```
 
 
 **Use this structure as a reference to debug your own model!**  
