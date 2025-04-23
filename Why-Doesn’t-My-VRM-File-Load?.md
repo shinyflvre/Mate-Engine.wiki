@@ -34,7 +34,7 @@ Let’s talk Unity's humanoid system.
 VRM0.X and VRM1.0 files require a **very specific** bone setup to be valid.
 
 If you converted an MMD file (common mistake!) without properly adjusting the bones, the structure is likely invalid.  
-MMD and FBX bone structures are **not** the same as Unity’s Humanoid system — and that’s a problem.
+MMD bone structures are **not** the same as Unity’s Humanoid system — and that’s a problem.
 
 Here’s what a correct Humanoid hierarchy looks like:
 
