@@ -1,6 +1,5 @@
 # Why Does My VRM File Not Load?
 
-_(Let’s make this section friendly — I’m German too, I get the frustration!)_
 
 We’ve all been there. You’re super excited to load your very own custom model or your original character in **MateEngine**, and... **boom** — nothing happens. The model doesn’t show up at all.
 
