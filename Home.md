@@ -19,3 +19,4 @@ Essentially, `.me` is just a Unity AssetBundle file. This means you can use anyt
 - **[Create a .me Mod](https://github.com/shinyflvre/Mate-Engine/wiki/Create-.me-Mods)** (For Developers)  
 - **[Create a .me Custom Model](https://github.com/shinyflvre/Mate-Engine/wiki/Create-or-Convert-VRMs-to-.ME-Models)** (For VRM/VRChat Model Experts)  
 - **[Why Doesn’t My VRM File Load?](https://github.com/shinyflvre/Mate-Engine/wiki/Why-Doesn%E2%80%99t-My-VRM-File-Load%3F)** (Common Issues)  
+- **[MateSDK](https://github.com/shinyflvre/Mate-Engine/wiki/MateSDK)** (Usefull for Modders and Model Makers)
