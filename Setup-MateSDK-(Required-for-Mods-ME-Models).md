@@ -1,7 +1,3 @@
-Here’s your cleaned-up and properly formatted **GitHub Wiki** Markdown version of the setup guide. All original **image URLs are preserved** and the tone stays direct and helpful while fixing grammar, typos, and clarity:
-
----
-
 # Setting Up MateSDK for Modding
 
 Here’s a simple step-by-step guide on how to set up **MateSDK** to create mods or custom `.ME` models for **MateEngine**.
