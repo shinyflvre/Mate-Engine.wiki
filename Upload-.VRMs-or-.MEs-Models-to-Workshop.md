@@ -33,6 +33,10 @@ If you see a **"FIX IMG"** button instead of **"UPLOAD"**, this means:
 
 To fix this, click **"FIX IMG"**. A file explorer will open where you can select a new `.png` image.
 
+If your file is bigger than 700KB. it will show you this error.
+![image](https://github.com/user-attachments/assets/f2f53458-f630-4eb1-964f-88edba09a806)
+
+
 **Image requirements:**
 
 * Must visually represent your model.
