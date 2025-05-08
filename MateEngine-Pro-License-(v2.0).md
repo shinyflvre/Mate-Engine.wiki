@@ -1,5 +1,5 @@
 MateEngine Pro License (v2.0)
-PROJEC LICENSE
+PROJECT LICENSE
 PLEASE READ CAREFULLY  
 =========================
 
@@ -108,4 +108,4 @@ MateEngine is provided “as is”, without warranty of any kind, express or imp
 Any breach of this license automatically terminates your rights to use, modify, or distribute MateEngine and any derivative works.
 
 
-© 2025 Shiny and individual contributors. All rights reserved.
+© 2025 Johnson Jason and contributors. All rights reserved.
