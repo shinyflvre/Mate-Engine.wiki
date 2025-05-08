@@ -32,6 +32,20 @@ then you **must make the complete, corresponding source code** of your version *
 
 The source must be hosted on a **freely accessible public platform** (such as GitHub, GitLab, Codeberg, or similar) with no paywall or login required to view or download it.
 
+### 2A. **Use as a Library or Engine (Modding Clause)**
+
+You are permitted to use MateEngine as a library or engine to create games, mods, or applications, including by dynamically linking to it or embedding it.
+
+However, the following conditions apply:
+
+* If your project **includes, modifies, or statically links** MateEngine source code, it is considered a **derivative work** and must follow all terms of this license (see Sections 2 and 3).
+* If your project **only uses MateEngine as a library** (e.g., via dynamic linking or scripting interfaces), and does **not reuse full classes or methods** of MateEngine directly, then:
+
+  * You may license your project under any license you choose,
+  * **But you must make your project open-source and provide a link to a public code repository (e.g., GitHub)**,
+  * And you must not misrepresent your project as being officially affiliated with or endorsed by the MateEngine project.
+* In all cases, your project must be **non-commercial** and comply with the no-sell restriction (see Section 6).
+
 ---
 
 ### 3. **Redistribution Conditions**
