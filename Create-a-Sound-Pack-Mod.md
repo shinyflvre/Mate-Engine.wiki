@@ -2,7 +2,7 @@ In this Wiki entry we’ll explain how to create a **Voice Pack / Sound Pack** f
 
 Creating a Voice Pack or Sound Pack Mod is simple once you have **MateSDK** set up.  
 If you haven’t done that yet, follow this guide first:  
-[Setup MateSDK (Required for Mods and ME Models)](https://github.com/shinyflvre/Mate-Engine/wiki/Setup-MateSDK-%5C(Required-for-Mods-ME-Models%5C))
+https://github.com/shinyflvre/Mate-Engine/wiki/Setup-MateSDK-(Required-for-Mods-ME-Models)
 
 
 ---
