@@ -1,9 +1,8 @@
 How to Create a Dance Mod
 
-Creating a Dance Mod for the **Dance Player** is simple once you have **MateSDK** set up.  
+Creating a Voice Pack or Sound Pack Mod is simple once you have **MateSDK** set up.  
 If you haven’t done that yet, follow this guide first:  
-[Setup MateSDK (Required for Mods and ME Models)](https://github.com/shinyflvre/Mate-Engine/wiki/Setup-MateSDK-\(Required-for-Mods-ME-Models\))
-
+[Setup MateSDK (Required for Mods and ME Models)](https://github.com/shinyflvre/Mate-Engine/wiki/Setup-MateSDK-%5C(Required-for-Mods-ME-Models%5C))
 
 ---
 
